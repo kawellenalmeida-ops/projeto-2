@@ -1,0 +1,10 @@
+body{
+    background-color: red;
+}
+head{
+    background-color: blue;
+    max-width: 800px;
+    align-items: center;
+    padding: 18px;
+    color: black;
+}
